@@ -1,0 +1,14 @@
+node_modules
+dist
+dist_portable
+.git
+.gitignore
+.env
+.env.*
+!.env.example
+*.md
+.vscode
+electron
+tests
+*.log
+.DS_Store

@@ -1,0 +1,46 @@
+﻿# Dependencies
+node_modules/
+
+# Build outputs
+dist/
+dist_portable/
+coverage/
+*.tsbuildinfo
+
+# Electron builder artifacts
+*.blockmap
+builder-debug.yml
+builder-effective-config.yaml
+
+# Release packages
+*.exe
+*.zip
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Local backups or duplicated source snapshots
+色彩工坊源码/
+更新/
+backup_*/
+
+# Temporary checksum/output files
+hash.txt
+hash_v*.txt
+
+# Local screenshots/temporary assets
+d897a4570f2f9ae44ece196d7a181b71.png

@@ -1,0 +1,8 @@
+services:
+  web:
+    build: .
+    image: color-tools-web:latest
+    container_name: color-tools
+    ports:
+      - "9999:80"
+    restart: unless-stopped

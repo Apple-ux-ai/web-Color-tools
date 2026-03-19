@@ -7,6 +7,10 @@ dist_portable/
 coverage/
 *.tsbuildinfo
 
+# Python cache
+__pycache__/
+*.py[cod]
+
 # Electron builder artifacts
 *.blockmap
 builder-debug.yml
